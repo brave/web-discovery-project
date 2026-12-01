@@ -8,7 +8,9 @@ overrides:
   'brace-expansion@>=1.0.0 <1.1.21': 1.1.21
   'brace-expansion@>=2.0.0 <2.1.7': 2.1.7
   cookie: 0.7.0
-  engine.io: 6.6.11
+  'cross-spawn@>=6.0.0 <6.0.7': 6.0.10
+  'cross-spawn@>=7.0.0 <7.1.0': 7.1.2
+  engine.io: 6.6.13
   eslint: 9.39.2
   fast-uri: 3.1.9
   follow-redirects: 1.16.2
