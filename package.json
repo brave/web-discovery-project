@@ -112,7 +112,7 @@
     "watch-detector": "1.0.2",
     "web-ext": "10.6.0",
     "webpack": "5.110.1",
-    "ws": "8.21.0"
+    "ws": "8.23.0"
   },
   "dependencies": {
     "@cliqz/url-parser": "1.1.5",
