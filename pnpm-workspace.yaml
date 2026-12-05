@@ -33,6 +33,8 @@ patchedDependencies:
 allowBuilds:
   spawn-sync: false
 
+minimumReleaseAge: 2880
+
 auditConfig:
   ignoreGhsas:
     # glob <=14.0.5: absolute `ignore` pattern bypassed when root/cwd contains
