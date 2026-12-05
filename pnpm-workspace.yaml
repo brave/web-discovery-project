@@ -20,6 +20,7 @@ overrides:
   serialize-javascript: 7.1.3
   tmp: 0.2.7
   micromatch: 4.0.8
+  'minimatch@>=7.0.0 <11.0.10': 11.0.10
   ws: 8.23.0
   uuid: 14.0.0
   shell-quote: 1.12.0
@@ -31,3 +32,11 @@ patchedDependencies:
 # A spawnSync polyfill for Node <0.12, pulled in via web-ext -> fx-runner.
 allowBuilds:
   spawn-sync: false
+
+auditConfig:
+  ignoreGhsas:
+    # glob <=14.0.5: absolute `ignore` pattern bypassed when root/cwd contains
+    # braces. Only fixed in 14.0.6; legacy build deps (broccoli, rimraf, testem)
+    # need the glob 5/7/8 API and break if overridden. Vulnerable pattern not
+    # used.
+    - GHSA-c6wh-w8c3-cv3g
