@@ -25,6 +25,7 @@ overrides:
   uuid: 14.0.0
   shell-quote: 1.12.0
   undici: 7.30.1
+  node-forge: 1.5.0
 
 patchedDependencies:
   broccoli@3.5.2: patches/broccoli@3.5.2.patch
